@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+statsmodels
+lifelines
+scanpy
+anndata
+h5py
+matplotlib
+requests
+python-docx
